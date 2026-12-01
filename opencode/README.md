@@ -11,7 +11,7 @@ $ ./build.sh
 
 Setup
 ```bash
-$ mkdir ~/.opencode/config ~/.opencode/share ~/.opencode/tmp
+$ mkdir -p ~/.opencode/cnf ~/.opencode/share ~/.opencode/tmp
 $ cp opencode.sh ~/bin/opencode
 $ chmod +x ~/bin/opencode
 ```

@@ -9,16 +9,20 @@ Build
 $ ./build.sh
 ```
 
-Setup Token
+Setup
+```bash
+$ mkdir -p ~/.claude/cnf ~/.claude/tmp
+$ cp claude.sh ~/bin/claude
+$ chmod +x ~/bin/claude
+```
+
+Auth
 ```bash
 docker run -it --rm hardeneduser/claude-code:latest setup-token
 ```
 
 Run
 ```bash
-$ cp claude.sh ~/bin/claude
-$ chmod +x ~/bin/claude
-
 $ cd ~/foo/bar/project
 $ claude
 ```
