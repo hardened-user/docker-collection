@@ -11,7 +11,7 @@ $ ./build.sh
 
 Setup
 ```bash
-$ mkdir -p ~/.codex/cnf ~/.codex/tmp
+$ mkdir -p ~/.codex/entrypoint.d ~/.codex/home ~/.codex/tmp
 $ cp codex.sh ~/bin/codex
 $ chmod +x ~/bin/codex
 ```
