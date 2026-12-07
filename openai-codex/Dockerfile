@@ -18,6 +18,7 @@ RUN apk update && \
         curl less jq yq \
         helm git github-cli \
         postgresql-client \
+        android-tools-adb \
         python3 py3-pip py3-requests py3-yaml py3-ruamel.yaml py3-pillow && \
     rm -rf /var/cache/apk/*
 
